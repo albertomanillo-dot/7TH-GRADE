@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="UTF-8">
+<meta name="google" content="notranslate">
+<meta http-equiv="Content-Language" content="en">
+<meta name="translation-tool" content="no">
+<meta name="yandex" content="noindex, notranslate">
+<meta http-equiv="cache-control" content="no-transform">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Southwest Region Quiz – 7th Grade – Social Studies – Boston 2026</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+:root {
+  --navy:#0f2044; --gold:#c8992a; --green:#16a34a; --red:#dc2626;
+  --bg:#f5f4ef; --white:#ffffff; --border:#d4d0c8; --text:#1a1a1a;
+  --muted:#6b7280; --blue:#1e40af; --purple:#6d28d9;
+}
+[translate="no"],.notranslate{-webkit-user-select:text}
+font[face],.goog-te-banner-frame,.goog-te-menu-frame,#goog-gt-tt,
+.goog-tooltip,.goog-tooltip-content,.goog-text-highlight{display:none!important;visibility:hidden!important}
+body{top:0!important}
+input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus,input:-webkit-autofill:active{
+  -webkit-box-shadow:0 0 0 30px #fff inset!important;-webkit-text-fill-color:var(--navy)!important;
+  transition:background-color 5000s ease-in-out 0s}
+html{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  background:var(--bg);color:var(--text);font-size:15px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* LOGIN */
+#login-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:var(--navy);padding:16px}
+.login-card{background:#fff;border-radius:14px;padding:32px 24px;max-width:420px;width:100%;
+  text-align:center;box-shadow:0 8px 40px rgba(0,0,0,.45)}
+.login-logo{font-size:.7rem;font-weight:700;letter-spacing:.15em;color:var(--navy);
+  text-transform:uppercase;margin-bottom:8px;opacity:.55}
+.login-title{font-size:1.65rem;font-weight:700;color:var(--navy);margin-bottom:4px}
+.login-sub{font-size:.85rem;color:var(--muted);margin-bottom:24px}
+#login-err{color:var(--red);font-size:.82rem;margin-bottom:10px;min-height:20px}
+.login-input{display:block;width:100%;padding:13px 14px;border:2px solid var(--border);
+  border-radius:8px;font-size:16px;font-family:inherit;margin-bottom:12px;outline:none;
+  -webkit-appearance:none;background:#fff;color:var(--text)}
+.login-input:focus{border-color:var(--navy)}
+.login-btn{display:block;width:100%;padding:15px;background:var(--navy);color:var(--gold);
+  border:none;border-radius:8px;font-size:1rem;font-weight:700;font-family:inherit;
+  cursor:pointer;letter-spacing:.04em;margin-top:8px;min-height:48px}
+.login-btn:hover,.login-btn:active{opacity:.88}
+
+/* EXAM INFO BAR */
+#exam-info-bar{background:var(--navy);color:rgba(255,255,255,.85);font-size:.75rem;
+  padding:7px 16px;display:none;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:4px;position:sticky;top:0;z-index:90}
+#exam-info-bar.active{display:flex}
+.eib-name{font-weight:700;color:var(--gold)}
+.eib-times{color:rgba(255,255,255,.6);font-size:.7rem}
+
+/* EXAM SCREEN */
+#exam-screen{display:none;max-width:900px;margin:0 auto;padding:16px 12px 110px}
+
+/* TABS */
+.tab-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab-btn{padding:11px 22px;border:2px solid var(--navy);border-radius:8px;background:#fff;
+  color:var(--navy);font-size:.9rem;font-weight:600;font-family:inherit;cursor:pointer;min-height:44px;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.tab-btn.active{background:var(--navy);color:var(--gold)}
+.tab-btn:hover{opacity:.85}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* SECTION CARD */
+.sc{background:#fff;border-radius:12px;border:1px solid var(--border);
+  padding:20px 16px;margin-bottom:18px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+.sc-head{display:flex;align-items:flex-start;margin-bottom:14px;
+  padding-bottom:12px;border-bottom:2px solid var(--bg)}
+.sc-letter{width:36px;height:36px;min-width:36px;background:var(--navy);color:var(--gold);
+  border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:1rem;margin-right:12px;flex-shrink:0}
+.sc-title{font-weight:700;font-size:.92rem;color:var(--navy);line-height:1.4}
+.sc-pts{font-size:.72rem;color:var(--muted);margin-top:2px}
+.instr{background:#eef3ff;border:1px solid #c0d4f0;border-radius:8px;
+  padding:10px 12px;font-size:.82rem;color:var(--blue);margin-bottom:14px;line-height:1.55}
+
+/* TRUE/FALSE */
+.tf-row{display:flex;align-items:flex-start;flex-wrap:wrap;padding:12px 0;
+  border-bottom:1px solid var(--bg)}
+.tf-row:last-child{border-bottom:none}
+.tf-num{width:24px;min-width:24px;font-size:.78rem;font-weight:700;color:var(--gold);
+  padding-top:4px;flex-shrink:0}
+.tf-body{flex:1;min-width:160px}
+.tf-txt{font-size:.92rem;color:#333;line-height:1.7;margin-bottom:10px}
+.tf-btns{display:flex;gap:8px}
+.tf-btn{padding:10px 22px;border:2px solid var(--border);border-radius:8px;
+  font-size:.88rem;font-weight:700;font-family:inherit;cursor:pointer;
+  background:#fff;min-height:46px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  transition:background .12s}
+.tf-btn:hover{background:#f0f4ff}
+.tf-btn.tf-t.on{background:var(--green);color:#fff;border-color:var(--green)}
+.tf-btn.tf-f.on{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* FILL-IN SELECT */
+.fi-row{display:flex;align-items:flex-start;padding:12px 0;
+  border-bottom:1px solid var(--bg);flex-wrap:wrap}
+.fi-row:last-child{border-bottom:none}
+.fi-num{width:24px;min-width:24px;font-size:.78rem;font-weight:700;color:var(--gold);
+  padding-top:4px;flex-shrink:0}
+.fi-body{flex:1;min-width:0;font-size:.92rem;color:#333;line-height:2}
+.fi-select{display:inline-block;padding:7px 32px 7px 11px;border:2px solid var(--navy);
+  border-radius:8px;font-size:15px;font-family:inherit;color:var(--navy);
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230f2044' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 8px center;
+  -webkit-appearance:none;appearance:none;outline:none;cursor:pointer;
+  min-height:42px;margin:0 4px;vertical-align:middle;max-width:55vw}
+.fi-select:focus{border-color:var(--gold)}
+
+/* RADIO / MC */
+.qr{display:flex;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--bg)}
+.qr:last-child{border-bottom:none}
+.qnum{width:24px;min-width:24px;font-size:.78rem;font-weight:700;color:var(--gold);
+  padding-top:3px;flex-shrink:0}
+.qbody{flex:1;min-width:0}
+.qtxt{font-size:.92rem;color:#333;line-height:1.7}
+.rg{display:flex;flex-wrap:wrap;margin-top:10px;gap:8px}
+.ropt{display:flex;align-items:center;padding:10px 16px;border:2px solid var(--border);
+  border-radius:8px;cursor:pointer;font-size:.9rem;font-family:inherit;min-height:46px;
+  background:#fff;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ropt input{margin-right:7px;cursor:pointer}
+.ropt:hover{background:#f0f4ff}
+.ropt.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* SUBMIT BAR */
+#submit-bar{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;
+  border-top:2px solid var(--border);padding:12px 16px;z-index:100;
+  align-items:center;justify-content:space-between;box-shadow:0 -2px 12px rgba(0,0,0,.08);
+  flex-wrap:wrap;gap:8px}
+#submit-bar.active{display:flex}
+.sb-info{font-size:.82rem;color:var(--muted);flex:1;min-width:140px}
+.sb-btn{padding:13px 26px;background:var(--navy);color:var(--gold);border:none;
+  border-radius:8px;font-size:.95rem;font-weight:700;font-family:inherit;
+  cursor:pointer;min-height:48px;white-space:nowrap}
+.sb-btn:hover{opacity:.88}
+
+/* RESULTS */
+#res-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;
+  background:rgba(0,0,0,.82);z-index:200;align-items:flex-start;
+  justify-content:center;padding:12px;overflow-y:auto}
+#res-overlay.active{display:flex}
+.res-card{background:#fff;border-radius:16px;padding:24px 18px;
+  max-width:520px;width:100%;margin:auto}
+.res-title{font-size:1.3rem;font-weight:700;color:var(--navy);margin-bottom:4px;text-align:center}
+.res-sub{font-size:.8rem;color:var(--muted);margin-bottom:14px;text-align:center}
+.res-grade-box{background:var(--navy);border-radius:12px;padding:16px;
+  text-align:center;margin-bottom:14px}
+.res-grade-num{font-size:3.2rem;font-weight:700;color:var(--gold);line-height:1}
+.res-grade-lbl{font-size:.75rem;color:rgba(255,255,255,.6);text-transform:uppercase;
+  letter-spacing:.1em;margin-top:4px}
+.res-grade-pct{font-size:1rem;color:rgba(255,255,255,.8);margin-top:6px}
+.res-score-row{background:var(--bg);border:1px solid var(--border);border-radius:10px;
+  padding:14px;text-align:center;font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:16px}
+.res-dl-box{background:#f0fdf4;border:1.5px solid #86efac;border-radius:10px;
+  padding:14px;font-size:.85rem;color:#166534;line-height:1.65;margin-bottom:14px}
+.res-close-btn{display:block;width:100%;padding:14px;background:var(--navy);color:var(--gold);
+  border:none;border-radius:10px;font-size:1rem;font-weight:700;font-family:inherit;
+  cursor:pointer;min-height:48px;margin-top:6px}
+
+/* ALERT */
+#alert-banner{position:fixed;top:0;left:0;right:0;z-index:300}
+.alert-msg{background:#dc2626;color:#fff;padding:14px 16px;font-size:.88rem;
+  font-weight:700;text-align:center}
+
+/* PROTECTION */
+#exam-screen,#exam-screen *{
+  -webkit-user-select:none!important;-moz-user-select:none!important;user-select:none!important}
+#exam-screen input,#exam-screen select,#exam-screen textarea{
+  -webkit-user-select:text!important;user-select:text!important}
+#exam-screen::after{content:'';position:fixed;top:0;left:0;right:0;bottom:0;
+  pointer-events:none;z-index:9999;
+  background-image:repeating-linear-gradient(-45deg,transparent,transparent 80px,
+    rgba(15,32,68,0.04) 80px,rgba(15,32,68,0.04) 82px)}
+
+@media(max-width:480px){
+  body{font-size:13px}
+  .tab-btn{padding:9px 14px;font-size:.82rem}
+  .res-grade-num{font-size:2.4rem}
+  .res-card{padding:18px 14px}
+  .tf-btn{padding:9px 16px}
+}
+</style>
+</head>
+<body class="notranslate">
+
+<div id="exam-info-bar">
+  <span class="eib-name" id="eib-name">—</span>
+  <span class="eib-times" id="eib-times">—</span>
+</div>
+
+<!-- LOGIN -->
+<div id="login-screen">
+  <div class="login-card">
+    <div class="login-logo">Colegio Boston Flexible · 2026</div>
+    <div class="login-title">Southwest Region Quiz</div>
+    <div class="login-sub">Social Studies &nbsp;·&nbsp; 7th Grade &nbsp;·&nbsp; Weeks 1–4</div>
+    <div id="login-err"></div>
+    <input id="inp-email" class="login-input" type="email" placeholder="your.email@redboston.edu.co"
+      autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false">
+    <input id="inp-code" class="login-input" type="text" placeholder="Exam code (from teacher)"
+      autocomplete="off" spellcheck="false" style="margin-bottom:20px;">
+    <button class="login-btn" onclick="doLogin()">Start Quiz &rarr;</button>
+  </div>
+</div>
+
+<div id="alert-banner"></div>
+
+<!-- EXAM -->
+<div id="exam-screen">
+  <div class="tab-row">
+    <button class="tab-btn active" onclick="showTab('tab1',this)">✅ Part 1 · True / False &amp; Fill In</button>
+    <button class="tab-btn" onclick="showTab('tab2',this)">🌎 Part 2 · Multiple Choice</button>
+  </div>
+
+  <!-- TAB 1 -->
+  <div id="tab-tab1" class="tab-panel active">
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-letter">A</div>
+        <div>
+          <div class="sc-title">True or False</div>
+          <div class="sc-pts">1 pt each · 4 questions</div>
+        </div>
+      </div>
+      <div class="instr">Read each statement carefully. Tap <strong>True</strong> or <strong>False</strong>.</div>
+      <div id="tf-qs"></div>
+    </div>
+
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-letter">B</div>
+        <div>
+          <div class="sc-title">Fill In the Blank</div>
+          <div class="sc-pts">1 pt each · 4 questions</div>
+        </div>
+      </div>
+      <div class="instr">Choose the correct word from the dropdown to complete each sentence.</div>
+      <div id="fi-qs"></div>
+    </div>
+  </div>
+
+  <!-- TAB 2 -->
+  <div id="tab-tab2" class="tab-panel">
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-letter">C</div>
+        <div>
+          <div class="sc-title">Multiple Choice</div>
+          <div class="sc-pts">1 pt each · 4 questions</div>
+        </div>
+      </div>
+      <div class="instr">Select the best answer for each question.</div>
+      <div id="mc-qs"></div>
+    </div>
+  </div>
+</div>
+
+<div id="submit-bar">
+  <div class="sb-info" id="sb-info">Answer all questions, then submit.</div>
+  <button class="sb-btn" onclick="doSubmit()">Submit Quiz ✓</button>
+</div>
+
+<div id="res-overlay">
+  <div class="res-card">
+    <div class="res-title">✅ Quiz Submitted!</div>
+    <div class="res-sub" id="res-name"></div>
+    <div style="font-size:.75rem;color:var(--muted);text-align:center;margin-bottom:10px;" id="res-times">—</div>
+    <div class="res-grade-box">
+      <div class="res-grade-num" id="res-grade">—</div>
+      <div class="res-grade-lbl">Final Grade / 5.0</div>
+      <div class="res-grade-pct" id="res-pct">—</div>
+    </div>
+    <div class="res-score-row" id="res-correct-row">—</div>
+    <div id="res-download-msg" class="res-dl-box" style="display:none;"></div>
+    <button class="res-close-btn" onclick="closeResults()">Close &amp; Download Receipt</button>
+  </div>
+</div>
+
+<script>
+// ===================== ANTI-TRANSLATION =====================
+(function(){
+  document.documentElement.setAttribute('translate','no');
+  document.documentElement.classList.add('notranslate');
+  var obs=new MutationObserver(function(muts){
+    muts.forEach(function(m){
+      m.addedNodes.forEach(function(n){
+        if(n.nodeType===1){
+          if((n.tagName==='SCRIPT'&&n.src&&n.src.indexOf('translate.google')>-1)||
+             (n.tagName==='IFRAME'&&n.id&&n.id.indexOf('google_translate')>-1)||
+             (n.tagName==='FONT'&&n.hasAttribute('face'))){
+            n.parentNode&&n.parentNode.removeChild(n);
+          }
+        }
+      });
+    });
+  });
+  obs.observe(document.documentElement,{childList:true,subtree:true});
+  var attrObs=new MutationObserver(function(muts){
+    muts.forEach(function(m){
+      if(m.type==='attributes'&&m.attributeName==='class'){
+        var el=m.target;
+        if(el.classList.contains('translated-ltr')||el.classList.contains('translated-rtl')){
+          el.classList.remove('translated-ltr','translated-rtl');
+          location.reload();
+        }
+      }
+    });
+  });
+  attrObs.observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+})();
+
+// ===================== CONFIG =====================
+const BOT='8681279057:AAGPtmtYUUtUYj02wt5H8YnGBacSndS-sYc';
+const CID='6201658868';
+const BLACKLIST_URL='https://script.google.com/a/macros/redboston.edu.co/s/AKfycbyyVmwIFHBP_D_U6HUq0fYPwmuAkn9jLQGYSTLJlGVErAIIGnQGAB6tUrgZwGWyOk--hA/exec';
+
+function blacklistCheck(code,callback){
+  var done=false;
+  var timer=setTimeout(function(){if(!done){done=true;callback(false);}},3000);
+  fetch(BLACKLIST_URL+'?code='+encodeURIComponent(code))
+    .then(function(r){return r.json();})
+    .then(function(d){if(!done){done=true;clearTimeout(timer);callback(d.blacklisted===true);}})
+    .catch(function(){if(!done){done=true;clearTimeout(timer);callback(false);}});
+}
+
+// ===================== STUDENTS =====================
+const STUDENTS={
+  'cacevedo@redboston.edu.co':       {first:'Carlos David',    last:'Acevedo Duque',        code:'4827',    v:1},
+  'andreaaguirre@redboston.edu.co':  {first:'Andrea Karolina', last:'Aguirre Contreras',    code:'3159',    v:2},
+  'mbarragan@redboston.edu.co':      {first:'Milton Santiago', last:'Barragan Rendon',      code:'7246',    v:1},
+  'fscampo@redboston.edu.co':        {first:'Flavia Sofia',    last:'Campo Revollo',        code:'6083',    v:2},
+  'jjcanal@redboston.edu.co':        {first:'Juan Jose',       last:'Canal Perez',          code:'5371',    v:1},
+  'daniellacastro@redboston.edu.co': {first:'Daniela',         last:'Castro Peñarada',      code:'8940',    v:2},
+  'carloscastro@redboston.edu.co':   {first:'Carlos Miguel',   last:'Castro Velez',         code:'2615',    v:1},
+  'alejandrocs@redboston.edu.co':    {first:'Alejandro',       last:'Celano Solis',         code:'9438',    v:2},
+  'dalejandro@redboston.edu.co':     {first:'Alejandro',       last:'De La Cruz Palma',     code:'1764',    v:1},
+  'adduarte@redboston.edu.co':       {first:'Alexander David', last:'Duarte Vega',          code:'5092',    v:2},
+  'jsecheverria@redboston.edu.co':   {first:'Juan Sebastian',  last:'Echeverria De La Hoz', code:'3847',    v:1},
+  'renatafigueroa@redboston.edu.co': {first:'Renata Isabel',   last:'Figueroa Molina',      code:'7523',    v:2},
+  'estebangarces@redboston.edu.co':  {first:'Esteban',         last:'Garces Ospino',        code:'4196',    v:1},
+  'samuelgarcia@redboston.edu.co':   {first:'Samuel',          last:'Garcia Lopera',        code:'8357',    v:2},
+  'martingomez@redboston.edu.co':    {first:'Martin',          last:'Gomez Ortega',         code:'6419',    v:1},
+  'tsgomez@redboston.edu.co':        {first:'Thaliana Sofia',  last:'Gomez Porras',         code:'2873',    v:2},
+  'helegonzalez@redboston.edu.co':   {first:'Helen Sofia',     last:'Gonzalez Torres',      code:'9164',    v:1},
+  'jsguerrero@redboston.edu.co':     {first:'Jordan Said',     last:'Guerrero Beltran',     code:'5038',    v:2},
+  'sgutierrez@redboston.edu.co':     {first:'Shaddai',         last:'Gutierrez Collante',   code:'7481',    v:1},
+  'iherrera@redboston.edu.co':       {first:'Isabella',        last:'Herrera Gomez',        code:'3629',    v:2},
+  'lindajimenez@redboston.edu.co':   {first:'Linda Valeria',   last:'Jimenez Rivadeneira',  code:'8045',    v:1},
+  'lmonterrosap@redboston.edu.co':   {first:'Leandro',         last:'Monterrosa Pacheco',   code:'4712',    v:2},
+  'mateomunoz@redboston.edu.co':     {first:'Mateo',           last:'Muñoz Torneth',        code:'6390',    v:1},
+  'emilynieto@redboston.edu.co':     {first:'Emily',           last:'Nieto Solorzano',      code:'2847',    v:2},
+  'emanuelordonez@redboston.edu.co': {first:'Emanuel',         last:'Ordoñez Quintero',     code:'9173',    v:1},
+  'isabellaprada@redboston.edu.co':  {first:'Isabella Sofia',  last:'Prada Gomez',          code:'5846',    v:2},
+  'ma-primo@redboston.edu.co':       {first:'Maria Angel',     last:'Primo Escorcia',       code:'3291',    v:1},
+  'dsramirez@redboston.edu.co':      {first:'Daniela Sofia',   last:'Ramirez Bauquez',      code:'7058',    v:2},
+  'jarobles@redboston.edu.co':       {first:'Juan Andres',     last:'Robles Perez',         code:'4637',    v:1},
+  'kevinrohenez@redboston.edu.co':   {first:'Kevin Daniel',    last:'Rohenez Cuello',       code:'8924',    v:2},
+  'lsilvera@redboston.edu.co':       {first:'Luciana',         last:'Silvera Del Castillo', code:'1583',    v:1},
+  'albertomanillo@redboston.edu.co': {first:'Alberto',         last:'Anillo',               code:'PROF-2026', v:1},
+};
+
+// ===================== EXAM DATA =====================
+const TF_DATA=[
+  {n:1, txt:"The Southwest Region is the only place in the United States where four states meet at one single point.", ans:"True"},
+  {n:2, txt:"Mexico borders the Southwest Region on the north.", ans:"False"},
+  {n:3, txt:"The capital of Texas is Houston.", ans:"False"},
+  {n:4, txt:"Farmers in the Southwest use irrigation to grow crops in the desert.", ans:"True"},
+];
+
+const SB_DATA=[
+  {n:1, pre:"The", post:"is the point where four states meet in the Southwest Region.",
+   ans:"Four Corners",
+   opts_v1:["Four Corners","Rocky Mountains","Gulf of Mexico","Colorado River"],
+   opts_v2:["Rocky Mountains","Four Corners","Colorado River","Gulf of Mexico"]},
+  {n:2, pre:"The capital of Arizona is", post:".",
+   ans:"Phoenix",
+   opts_v1:["Phoenix","Santa Fe","Austin","Oklahoma City"],
+   opts_v2:["Santa Fe","Oklahoma City","Phoenix","Austin"]},
+  {n:3, pre:"People use", post:"to bring water from far away to farms in the desert.",
+   ans:"irrigation",
+   opts_v1:["irrigation","segregation","protest","discrimination"],
+   opts_v2:["discrimination","protest","irrigation","segregation"]},
+  {n:4, pre:"The", post:"is considered the major river of the Southwest Region.",
+   ans:"Colorado River",
+   opts_v1:["Colorado River","Rio Grande","Red River","Arkansas River"],
+   opts_v2:["Red River","Arkansas River","Colorado River","Rio Grande"]},
+];
+
+const MC_DATA=[
+  {n:1, txt:"Which state is the second biggest in the entire nation?",
+   opts:["Arizona","Texas"], ans:"Texas"},
+  {n:2, txt:"The lowest 'step' of the Southwest's staircase-like land is called the ___.",
+   opts:["Great Plains","Coastal Plain"], ans:"Coastal Plain"},
+  {n:3, txt:"The Southwest Region has a strong cultural influence from ___.",
+   opts:["France and England","Spain and Mexico"], ans:"Spain and Mexico"},
+  {n:4, txt:"What is the capital city of New Mexico?",
+   opts:["Albuquerque","Santa Fe"], ans:"Santa Fe"},
+];
+
+// ===================== STATE =====================
+let stu=null, started=false, submitted=false;
+let examStartTime=null, examEndTime=null;
+let lastAlert=0, alertN=0;
+const eventLog=[];
+
+function logEvent(type,detail){
+  detail=detail||'';
+  const now=new Date();
+  const ts=now.toLocaleDateString('es-CO',{year:'numeric',month:'2-digit',day:'2-digit'})
+           +' '+now.toLocaleTimeString('es-CO',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+  eventLog.push({ts,type,detail});
+}
+
+// ===================== TELEGRAM =====================
+function tg(msg){
+  fetch('https://api.telegram.org/bot'+BOT+'/sendMessage',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({chat_id:CID,text:msg,parse_mode:'HTML'})
+  }).catch(function(){});
+}
+function tgFile(blob,fname,cap){
+  var fd=new FormData();
+  fd.append('chat_id',CID);
+  fd.append('document',blob,fname);
+  fd.append('caption',cap);
+  return fetch('https://api.telegram.org/bot'+BOT+'/sendDocument',{method:'POST',body:fd}).catch(function(){});
+}
+function tgDoc(blob,fname,cap){
+  tgFile(blob,fname,cap).catch(function(){tg(cap+'\n[PDF failed]');});
+}
+function tgStart(){
+  var now=new Date();
+  var ts=now.toLocaleString('es-CO',{timeZone:'America/Bogota'});
+  tg('🟢 <b>QUIZ STARTED</b>\n👤 '+stu.first+' '+stu.last+'.\n📧 '+stu.email+'\n📋 Version '+stu.v+'\n🕐 '+ts+'\n📚 Social Studies · 7th · Southwest Region');
+}
+function tgAlert(){
+  var now=Date.now();
+  if(now-lastAlert<15000) return;
+  lastAlert=now; alertN++;
+  var ts=new Date().toLocaleString('es-CO',{timeZone:'America/Bogota'});
+  tg('⚠️ <b>ALERT #'+alertN+'</b> – Tab/window switch\n👤 '+(stu?stu.first+' '+stu.last:'?')+'\n🕐 '+ts);
+  showAlertBanner('⚠️ Alert sent to your teacher!');
+}
+
+// ===================== LOGIN =====================
+function doLogin(){
+  var email=document.getElementById('inp-email').value.trim().toLowerCase();
+  var code=document.getElementById('inp-code').value.trim();
+  var err=document.getElementById('login-err');
+  if(!email||!code){err.textContent='Please enter your email and exam code.';return;}
+  var s=STUDENTS[email];
+  if(!s){err.textContent='Email not recognized. Check spelling.';return;}
+  if(s.code!==code){err.textContent='Incorrect exam code. Try again.';return;}
+  stu={...s,email};
+  err.textContent='Verifying access...';
+  blacklistCheck(s.code,function(isBlacklisted){
+    if(isBlacklisted){
+      err.textContent='🚫 This code has been deactivated. Please speak with your teacher.';
+    } else {
+      err.textContent='';
+      launchExam();
+    }
+  });
+}
+
+function launchExam(){
+  document.getElementById('login-screen').style.display='none';
+  document.getElementById('exam-screen').style.display='block';
+  document.getElementById('submit-bar').classList.add('active');
+  document.getElementById('exam-info-bar').classList.add('active');
+  started=true;
+  examStartTime=new Date();
+  buildAll();
+  updateInfoBar();
+  setupProtection();
+  setupWatermark();
+  setupExit();
+  logEvent('STARTED','V'+stu.v);
+  tgStart();
+}
+
+// ===================== BUILD =====================
+var h=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};
+
+function buildAll(){
+  buildTF();
+  buildFI(stu.v);
+  buildMC();
+}
+
+function buildTF(){
+  var html='';
+  TF_DATA.forEach(function(q){
+    html+='<div class="tf-row">'
+      +'<span class="tf-num">'+q.n+'.</span>'
+      +'<div class="tf-body">'
+        +'<div class="tf-txt">'+h(q.txt)+'</div>'
+        +'<div class="tf-btns">'
+          +'<button class="tf-btn tf-t" id="tf-t-'+q.n+'" onclick="selTF('+q.n+',\'True\')">✅ True</button>'
+          +'<button class="tf-btn tf-f" id="tf-f-'+q.n+'" onclick="selTF('+q.n+',\'False\')">❌ False</button>'
+        +'</div>'
+      +'</div>'
+    +'</div>';
+  });
+  document.getElementById('tf-qs').innerHTML=html;
+}
+
+function buildFI(v){
+  var html='';
+  SB_DATA.forEach(function(s){
+    var opts=v===1?s.opts_v1:s.opts_v2;
+    var sel='<select class="fi-select" id="fi-'+s.n+'" onchange="updProg()"><option value="">— choose —</option>';
+    opts.forEach(function(o){sel+='<option value="'+h(o)+'">'+h(o)+'</option>';});
+    sel+='</select>';
+    html+='<div class="fi-row">'
+      +'<span class="fi-num">'+s.n+'.</span>'
+      +'<div class="fi-body">'+h(s.pre)+' '+sel+' '+h(s.post)+'</div>'
+    +'</div>';
+  });
+  document.getElementById('fi-qs').innerHTML=html;
+}
+
+function buildMC(){
+  var html='';
+  MC_DATA.forEach(function(q){
+    var opts=q.opts.map(function(o){
+      return '<label class="ropt" onclick="selR(this,\'mc-'+q.n+'\')">'
+        +'<input type="radio" name="mc-'+q.n+'" value="'+h(o)+'"> '+h(o)
+        +'</label>';
+    }).join('');
+    html+='<div class="qr">'
+      +'<span class="qnum">'+q.n+'.</span>'
+      +'<div class="qbody">'
+        +'<div class="qtxt" style="margin-bottom:8px">'+h(q.txt)+'</div>'
+        +'<div class="rg">'+opts+'</div>'
+      +'</div>'
+    +'</div>';
+  });
+  document.getElementById('mc-qs').innerHTML=html;
+}
+
+// ===================== UI HELPERS =====================
+function selTF(n,val){
+  document.getElementById('tf-t-'+n).classList.toggle('on',val==='True');
+  document.getElementById('tf-f-'+n).classList.toggle('on',val==='False');
+  document.getElementById('tf-t-'+n).dataset.chosen=val;
+  updProg();
+}
+function getTFAns(n){
+  var btn=document.getElementById('tf-t-'+n);
+  return btn?(btn.dataset.chosen||''):'';
+}
+function selR(label,name){
+  document.querySelectorAll('[name="'+name+'"]').forEach(function(r){
+    r.closest('.ropt').classList.remove('sel');
+  });
+  label.classList.add('sel');
+  updProg();
+}
+function showTab(id,btn){
+  document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
+  document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ===================== PROGRESS =====================
+var G=12;
+function updProg(){
+  var done=countDone();
+  document.getElementById('sb-info').textContent=
+    done===G?'✅ All done! Ready to submit.':done+'/'+G+' answered ('+Math.round(done/G*100)+'%)';
+}
+function countDone(){
+  var c=0;
+  TF_DATA.forEach(function(q){if(getTFAns(q.n))c++;});
+  SB_DATA.forEach(function(s){var el=document.getElementById('fi-'+s.n);if(el&&el.value)c++;});
+  MC_DATA.forEach(function(q){if(document.querySelector('input[name="mc-'+q.n+'"]:checked'))c++;});
+  return c;
+}
+
+// ===================== INFO BAR =====================
+function updateInfoBar(){
+  document.getElementById('eib-name').textContent=stu.first+' '+stu.last+' · V'+stu.v;
+  var interval=setInterval(function(){
+    if(!started){clearInterval(interval);return;}
+    var elapsed=Math.floor((Date.now()-examStartTime)/1000);
+    var m=Math.floor(elapsed/60),s=elapsed%60;
+    document.getElementById('eib-times').textContent=
+      String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+  },1000);
+}
+
+// ===================== ANSWERS & SCORE =====================
+function getAnswers(){
+  var ans={};
+  TF_DATA.forEach(function(q){ans['tf-'+q.n]=getTFAns(q.n);});
+  SB_DATA.forEach(function(s){var el=document.getElementById('fi-'+s.n);ans['fi-'+s.n]=el?el.value:'';});
+  MC_DATA.forEach(function(q){var sel=document.querySelector('input[name="mc-'+q.n+'"]:checked');ans['mc-'+q.n]=sel?sel.value:'';});
+  return ans;
+}
+function calcScore(ans){
+  var tf=0,fi=0,mc=0;
+  TF_DATA.forEach(function(q){if(ans['tf-'+q.n]===q.ans)tf++;});
+  SB_DATA.forEach(function(s){if(ans['fi-'+s.n]===s.ans)fi++;});
+  MC_DATA.forEach(function(q){if(ans['mc-'+q.n]===q.ans)mc++;});
+  return{tf:tf,fi:fi,mc:mc,total:tf+fi+mc};
+}
+
+// ===================== SUBMIT =====================
+function doSubmit(){
+  if(submitted)return;
+  var ans=getAnswers();
+  var done=countDone();
+  if(done<G){if(!confirm('You have '+(G-done)+' unanswered question(s). Submit anyway?'))return;}
+  submitted=true;
+  examEndTime=new Date();
+  var sc=calcScore(ans);
+  var pct=Math.round(sc.total/G*100);
+  var grade=Math.max(1.0,(sc.total/G*4+1)).toFixed(1);
+  var fmt=function(d){return d.toLocaleString('es-CO',{timeZone:'America/Bogota',
+    hour:'2-digit',minute:'2-digit',hour12:false,day:'2-digit',month:'2-digit',year:'numeric'});};
+  var startStr=fmt(examStartTime), endStr=fmt(examEndTime);
+  var elapsed=Math.round((examEndTime-examStartTime)/60000);
+
+  document.getElementById('res-name').textContent=stu.first+' '+stu.last+'. | 7th Grade | V'+stu.v;
+  document.getElementById('res-grade').textContent=grade;
+  document.getElementById('res-pct').textContent=sc.total+'/'+G+' correct  ('+pct+'%)';
+  document.getElementById('res-times').textContent='Start: '+startStr+'  ·  End: '+endStr+'  ·  '+elapsed+' min';
+  document.getElementById('res-correct-row').textContent=
+    'A (T/F): '+sc.tf+'/4   ·   B (Fill-In): '+sc.fi+'/4   ·   C (MC): '+sc.mc+'/4';
+  document.getElementById('res-overlay').classList.add('active');
+  document.getElementById('submit-bar').style.display='none';
+  try{sendPDF(sc,ans,grade,pct,startStr,endStr);}catch(e){console.error(e);}
+}
+
+function closeResults(){
+  document.getElementById('res-overlay').classList.remove('active');
+  if(window._studentPdfBlob){
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(window._studentPdfBlob);
+    a.download=window._studentPdfFname||'Quiz_Receipt.pdf';
+    a.click();
+  }
+}
+
+// ===================== ALERT BANNER =====================
+function showAlertBanner(msg){
+  var b=document.getElementById('alert-banner');
+  b.innerHTML='<div class="alert-msg">'+msg+'</div>';
+  setTimeout(function(){b.innerHTML='';},4000);
+}
+
+// ===================== PDF =====================
+function sendPDF(sc,ans,grade,pct,startStr,endStr){
+  if(typeof window.jspdf==='undefined'&&typeof window.jsPDF==='undefined') throw new Error('jsPDF not loaded');
+  var jsPDF=(window.jspdf||window).jsPDF;
+
+  function buildDoc(teacher){
+    var doc=new jsPDF({unit:'mm',format:'a4'});
+    var W=210,M=12,bW=W-M*2;
+    var NAVY=[15,32,68],GOLD=[200,153,42],GREEN=[22,163,74],RED=[220,38,38],LGRAY=[240,238,233];
+    function sf(sz,style,clr){doc.setFontSize(sz);doc.setFont('helvetica',style);if(clr)doc.setTextColor(clr[0],clr[1],clr[2]);}
+    function fr(x,y,w,hh,clr){doc.setFillColor(clr[0],clr[1],clr[2]);doc.rect(x,y,w,hh,'F');}
+
+    fr(M,8,bW,18,NAVY);
+    sf(13,'bold',GOLD);doc.text('COLEGIO BOSTON FLEXIBLE',W/2,16,{align:'center'});
+    sf(8,'normal',[200,200,200]);doc.text('Southwest Region Quiz · Social Studies 7th · '+new Date().toLocaleDateString('es-CO'),W/2,22,{align:'center'});
+
+    var y=32;
+    fr(M,y,bW,16,LGRAY);
+    sf(9,'bold',NAVY);doc.text('Student: '+stu.first+' '+stu.last,M+3,y+6);
+    sf(8,'normal',NAVY);doc.text('Email: '+stu.email,M+3,y+11);
+    sf(8,'normal',NAVY);doc.text('Version: '+stu.v,M+bW-38,y+6);
+    sf(8,'normal',NAVY);doc.text('Start: '+startStr,M+bW-38,y+11);
+    y+=20;
+
+    fr(M,y,bW,18,NAVY);
+    sf(14,'bold',[255,255,255]);doc.text('GRADE: '+grade+' / 5.0',W/2,y+8,{align:'center'});
+    sf(9,'normal',GOLD);doc.text(sc.total+'/'+G+' correct  ('+pct+'%)',W/2,y+14,{align:'center'});
+    y+=22;
+
+    sf(8,'bold',NAVY);
+    doc.text('Section A (T/F): '+sc.tf+'/4',M+3,y+5);
+    doc.text('Section B (Fill-In): '+sc.fi+'/4',M+bW/3+3,y+5);
+    doc.text('Section C (MC): '+sc.mc+'/4',M+2*bW/3+3,y+5);
+    y+=12;
+
+    if(teacher){
+      fr(M,y,bW,7,NAVY);
+      sf(7,'bold',[255,255,255]);
+      doc.text('#',M+2,y+5);doc.text('Question',M+8,y+5);
+      doc.text('Correct Answer',M+bW-48,y+5);doc.text('Student',M+bW-22,y+5);
+      y+=7;
+
+      var allQ=[].concat(
+        TF_DATA.map(function(q){return{id:'A'+q.n,txt:q.txt,correct:q.ans,student:ans['tf-'+q.n]||'—'};}),
+        SB_DATA.map(function(s){return{id:'B'+s.n,txt:s.pre+' ___ '+s.post,correct:s.ans,student:ans['fi-'+s.n]||'—'};}),
+        MC_DATA.map(function(q){return{id:'C'+q.n,txt:q.txt,correct:q.ans,student:ans['mc-'+q.n]||'—'};})
+      );
+      var rn=0;
+      allQ.forEach(function(item){
+        var ok=item.student===item.correct;
+        if(y+7>282){doc.addPage();y=12;}
+        fr(M,y,bW,7,ok?[245,255,245]:(rn%2===0?LGRAY:[255,248,248]));
+        doc.setDrawColor(220,216,208);doc.setLineWidth(.15);doc.line(M,y+7,M+bW,y+7);
+        sf(6,'bold',ok?GREEN:RED);doc.text(ok?'✓':'✗',M+1,y+5);
+        sf(6,'normal',[80,80,80]);doc.text(item.id,M+4,y+5);
+        sf(6,'normal',[50,50,50]);
+        var qs=String(item.txt);if(qs.length>44)qs=qs.substring(0,42)+'…';
+        doc.text(qs,M+9,y+5);
+        sf(6,'bold',GREEN);
+        var cs=String(item.correct);if(cs.length>16)cs=cs.substring(0,14)+'…';
+        doc.text(cs,M+bW-48,y+5);
+        sf(6,'bold',ok?GREEN:RED);
+        var ss=String(item.student);if(ss.length>16)ss=ss.substring(0,14)+'…';
+        doc.text(ss,M+bW-22,y+5);
+        y+=7;rn++;
+      });
+      if(y+20>282){doc.addPage();y=12;}
+      fr(M,y,bW,18,NAVY);
+      sf(14,'bold',[255,255,255]);doc.text('FINAL GRADE: '+grade+' / 5.0',W/2,y+8,{align:'center'});
+      sf(9,'normal',GOLD);doc.text(sc.total+'/'+G+' correct  ('+pct+'%)',W/2,y+14,{align:'center'});
+    }
+
+    var pages=doc.getNumberOfPages();
+    for(var p=1;p<=pages;p++){
+      doc.setPage(p);sf(6,'normal',[150,150,150]);
+      doc.text('Colegio Boston Flexible · Social Studies 7th · Southwest Region · 2026',W/2,292,{align:'center'});
+      doc.text('Page '+p+'/'+pages,W-M,292,{align:'right'});
+    }
+    return doc;
+  }
+
+  var studentDoc=buildDoc(false);
+  window._studentPdfBlob=studentDoc.output('blob');
+  window._studentPdfFname='Quiz_'+stu.first+'_'+stu.last+'_V'+stu.v+'.pdf';
+
+  var teacherDoc=buildDoc(true);
+  var teacherBlob=teacherDoc.output('blob');
+  var teacherFname='Correction_'+stu.first+'_'+stu.last+'_V'+stu.v+'.pdf';
+  var cap='📄 '+stu.first+' '+stu.last+' | 7th | V'+stu.v+' | '+sc.total+'/'+G+' | Grade: '+grade+'/5.0 | '+startStr+'→'+endStr;
+  tgDoc(teacherBlob,teacherFname,cap);
+}
+
+// ===================== PROTECTION =====================
+function setupProtection(){
+  var exam=document.getElementById('exam-screen');
+  if(!exam)return;
+  exam.addEventListener('contextmenu',function(e){e.preventDefault();e.stopPropagation();return false;},true);
+  exam.addEventListener('copy',function(e){e.preventDefault();e.stopPropagation();},true);
+  exam.addEventListener('cut',function(e){e.preventDefault();e.stopPropagation();},true);
+  document.addEventListener('paste',function(e){
+    var tag=(document.activeElement||{}).tagName||'';
+    if(['input','textarea'].includes(tag.toLowerCase()))e.preventDefault();
+  },true);
+  document.addEventListener('keydown',function(e){
+    var key=(e.key||'').toLowerCase();
+    var ctrl=e.ctrlKey||e.metaKey;
+    if(key==='printscreen'){e.preventDefault();return false;}
+    if(ctrl&&['c','x','a','p','s','u'].includes(key)){e.preventDefault();return false;}
+    if(key==='f12'){e.preventDefault();return false;}
+    if(ctrl&&e.shiftKey&&['i','j','c'].includes(key)){e.preventDefault();return false;}
+  },true);
+  exam.addEventListener('touchstart',function(e){if(e.touches.length>1)e.preventDefault();},{passive:false});
+}
+
+// ===================== WATERMARK =====================
+function setupWatermark(){
+  var existing=document.getElementById('wm-canvas');
+  if(existing)existing.parentNode.removeChild(existing);
+  var canvas=document.createElement('canvas');
+  canvas.id='wm-canvas';canvas.width=400;canvas.height=200;
+  var ctx=canvas.getContext('2d');
+  ctx.clearRect(0,0,400,200);ctx.save();
+  ctx.translate(200,100);ctx.rotate(-25*Math.PI/180);
+  ctx.font='bold 13px Arial, sans-serif';
+  ctx.fillStyle='rgba(15,32,68,0.10)';ctx.textAlign='center';
+  ctx.fillText(stu.first+' '+stu.last+' · V'+stu.v+' · Boston 2026',0,0);
+  ctx.restore();
+  var dataUrl=canvas.toDataURL('image/png');
+  var overlay=document.createElement('div');
+  overlay.id='wm-overlay';
+  overlay.style.cssText=['position:fixed','top:0','left:0','right:0','bottom:0',
+    'pointer-events:none','z-index:9998','background-image:url('+dataUrl+')',
+    'background-repeat:repeat','background-size:400px 200px','opacity:1'].join(';');
+  document.body.appendChild(overlay);
+}
+
+// ===================== EXIT DETECTION =====================
+function setupExit(){
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden)return;
+    setTimeout(function(){if(document.hidden&&!isInputFocused())tgAlert();},500);
+  });
+  if(!('ontouchstart' in window)){
+    window.addEventListener('blur',function(){
+      setTimeout(function(){if(!isInputFocused())tgAlert();},300);
+    });
+  }
+  window.addEventListener('beforeunload',function(e){
+    if(!submitted){tgAlert();e.preventDefault();e.returnValue='';}
+  });
+}
+function isInputFocused(){
+  var el=document.activeElement;if(!el)return false;
+  var tag=el.tagName.toLowerCase();
+  return tag==='input'||tag==='textarea'||tag==='select'||el.isContentEditable;
+}
+
+document.addEventListener('keydown',function(e){
+  if(!started&&e.key==='Enter')doLogin();
+});
+</script>
+</body>
+</html>
